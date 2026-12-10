@@ -40,10 +40,10 @@ importers:
         version: 1.16.1
       '@orpc/openapi':
         specifier: ^1.16.1
-        version: 1.16.1(ws@8.22.0)
+        version: 1.16.1(ws@8.23.0)
       '@orpc/server':
         specifier: ^1.16.2
-        version: 1.16.2(ws@8.22.0)
+        version: 1.16.2(ws@8.23.0)
       '@radix-ui/react-direction':
         specifier: ^1.2.0
         version: 1.2.0(@types/react@19.3.0)(react@19.3.1)
@@ -115,7 +115,7 @@ importers:
         version: 7.4.0(graphql@16.14.2)
       graphql-ws:
         specifier: ^6.4.1
-        version: 6.4.1(graphql@16.14.2)(ws@8.22.0)
+        version: 6.4.1(graphql@16.14.2)(ws@8.23.0)
       input-otp:
         specifier: ^1.5.0
         version: 1.5.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -183,8 +183,8 @@ importers:
         specifier: ^1.1.2
         version: 1.1.2(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       ws:
-        specifier: ^8.22.0
-        version: 8.22.0
+        specifier: ^8.23.0
+        version: 8.23.0
       zod:
         specifier: ^4.6.7
         version: 4.6.7
@@ -4186,8 +4186,8 @@ packages:
     resolution: {integrity: sha512-42AtmgqjV+X1VpdOfyTGOYRi0/zsoLqtXQckTmqTeybT+BDIbM/Guxo7x3pE2vtpr1ok6xRqM9OpBe+Jyoqyww==}
     engines: {node: '>=18'}
 
-  ws@8.22.0:
-    resolution: {integrity: sha512-Ydggc987+RO0AnWtZ/7Wq9FtNvcrL1b/RO0ud9mWjUPgDrsAAwQSF51sm2hm1XofbU/4jkpGEsLFsZZxU+1DOg==}
+  ws@8.23.0:
+    resolution: {integrity: sha512-wCkmX8QMOrKjgO8HW2WyDbTSGeqkocxgDzS9iR79rEAexty6/2qzilx3Ag8Tqf9ykop3irLKle0MtVn5qjVnoQ==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -4876,13 +4876,13 @@ snapshots:
     transitivePeerDependencies:
       - '@opentelemetry/api'
 
-  '@orpc/openapi@1.16.1(ws@8.22.0)':
+  '@orpc/openapi@1.16.1(ws@8.23.0)':
     dependencies:
       '@orpc/client': 1.16.1
       '@orpc/contract': 1.16.1
       '@orpc/interop': 1.16.1
       '@orpc/openapi-client': 1.16.1
-      '@orpc/server': 1.16.1(ws@8.22.0)
+      '@orpc/server': 1.16.1(ws@8.23.0)
       '@orpc/shared': 1.16.1
       '@orpc/standard-server': 1.16.1
       json-schema-typed: 8.0.2
@@ -4893,7 +4893,7 @@ snapshots:
       - fastify
       - ws
 
-  '@orpc/server@1.16.1(ws@8.22.0)':
+  '@orpc/server@1.16.1(ws@8.23.0)':
     dependencies:
       '@orpc/client': 1.16.1
       '@orpc/contract': 1.16.1
@@ -4907,12 +4907,12 @@ snapshots:
       '@orpc/standard-server-peer': 1.16.1
       cookie: 1.1.1
     optionalDependencies:
-      ws: 8.22.0
+      ws: 8.23.0
     transitivePeerDependencies:
       - '@opentelemetry/api'
       - fastify
 
-  '@orpc/server@1.16.2(ws@8.22.0)':
+  '@orpc/server@1.16.2(ws@8.23.0)':
     dependencies:
       '@orpc/client': 1.16.2
       '@orpc/contract': 1.16.2
@@ -4926,7 +4926,7 @@ snapshots:
       '@orpc/standard-server-peer': 1.16.2
       cookie: 1.1.1
     optionalDependencies:
-      ws: 8.22.0
+      ws: 8.23.0
     transitivePeerDependencies:
       - '@opentelemetry/api'
       - fastify
@@ -6584,11 +6584,11 @@ snapshots:
       '@graphql-typed-document-node/core': 3.2.0(graphql@16.14.2)
       graphql: 16.14.2
 
-  graphql-ws@6.4.1(graphql@16.14.2)(ws@8.22.0):
+  graphql-ws@6.4.1(graphql@16.14.2)(ws@8.23.0):
     dependencies:
       graphql: 16.14.2
     optionalDependencies:
-      ws: 8.22.0
+      ws: 8.23.0
 
   graphql-yoga@6.0.1(graphql@16.14.2):
     dependencies:
@@ -8057,7 +8057,7 @@ snapshots:
       string-width: 7.2.0
       strip-ansi: 7.2.0
 
-  ws@8.22.0: {}
+  ws@8.23.0: {}
 
   xtend@4.0.2: {}
 
